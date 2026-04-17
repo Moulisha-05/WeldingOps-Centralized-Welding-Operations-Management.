@@ -1,0 +1,2 @@
+# WeldingOps-Centralized-Welding-Operations-Management
+The objective of a Centralized Welding Operations Platform is to develop an integrated digital system that monitors, controls, and manages all welding activities from a single centralized interface. It aims to improve welding quality, ensure real-time process monitoring, reduce defects, and enhance productivity through data-driven decision-making.
