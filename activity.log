@@ -1,0 +1,29 @@
+[2026-04-02 20:40:59] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: admin
+[2026-04-02 20:41:14] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: admin
+[2026-04-02 20:41:20] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: admin
+[2026-04-02 20:41:22] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: admin
+[2026-04-02 20:42:03] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: supervisor1
+[2026-04-02 20:45:49] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: supervisor1
+[2026-04-02 20:48:49] [User: GUEST] [IP: ::1] Failed Login Attempt - Username: admin
+[2026-04-02 21:00:06] [User: 1] [IP: ::1] User Registration - Created new worker account: joseph
+[2026-04-02 21:03:51] [User: 1] [IP: ::1] Job Created - Job Code: JOB2026F515CE
+[2026-04-02 21:05:35] [User: 1] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 21:08:01] [User: 2] [IP: ::1] Job Status Updated - Job ID: 2, New Status: completed
+[2026-04-02 21:08:21] [User: 2] [IP: ::1] Job Status Updated - Job ID: 4, New Status: in_progress
+[2026-04-02 21:08:53] [User: 2] [IP: ::1] Job Status Updated - Job ID: 6, New Status: completed
+[2026-04-02 21:09:08] [User: 2] [IP: ::1] Job Status Updated - Job ID: 3, New Status: in_progress
+[2026-04-02 21:11:45] [User: 2] [IP: ::1] Job Created - Job Code: JOB2026906420
+[2026-04-02 21:12:23] [User: 2] [IP: ::1] Job Status Updated - Job ID: 10, New Status: assigned
+[2026-04-02 21:12:33] [User: 2] [IP: ::1] Job Status Updated - Job ID: 4, New Status: cancelled
+[2026-04-02 21:12:54] [User: 2] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 21:13:09] [User: 4] [IP: ::1] User Login - User logged in successfully
+[2026-04-02 21:14:39] [User: 4] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 21:14:49] [User: 1] [IP: ::1] User Login - User logged in successfully
+[2026-04-02 21:16:49] [User: 1] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 21:16:59] [User: 2] [IP: ::1] User Login - User logged in successfully
+[2026-04-02 21:17:27] [User: 2] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 21:23:25] [User: 1] [IP: ::1] User Login - User logged in successfully
+[2026-04-02 21:33:04] [User: 1] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 21:43:05] [User: 1] [IP: ::1] User Login - User logged in successfully
+[2026-04-02 21:43:53] [User: 1] [IP: ::1] User Logout - User logged out successfully
+[2026-04-02 22:04:17] [User: 1] [IP: ::1] User Login - User logged in successfully
